@@ -83,7 +83,7 @@
         <div class="sidebar">
             <h1>MSP Threat Intel</h1>
             <div class="section-label">VULNERABILITY FILTER</div>
-            <button id="btn-All" class="filter-btn active" onclick="filter('All')">All Vendors <span class="count-badge">100</span></button><button id="btn-Microsoft" class="filter-btn" onclick="filter('Microsoft')">Microsoft <span class="count-badge">6</span></button><button id="btn-Cisco" class="filter-btn" onclick="filter('Cisco')">Cisco <span class="count-badge">6</span></button><button id="btn-Citrix" class="filter-btn" onclick="filter('Citrix')">Citrix <span class="count-badge">3</span></button><button id="btn-Palo Alto" class="filter-btn" onclick="filter('Palo Alto')">Palo Alto <span class="count-badge">1</span></button><button id="btn-Check Point" class="filter-btn" onclick="filter('Check Point')">Check Point <span class="count-badge">1</span></button><button id="btn-Fortinet" class="filter-btn" onclick="filter('Fortinet')">Fortinet <span class="count-badge">2</span></button><button id="btn-Aruba" class="filter-btn" onclick="filter('Aruba')">Aruba <span class="count-badge">0</span></button><button id="btn-Other" class="filter-btn" onclick="filter('Other')">Other / Misc <span class="count-badge">81</span></button>
+            <button id="btn-All" class="filter-btn active" onclick="filter('All')">All Vendors <span class="count-badge">100</span></button><button id="btn-Microsoft" class="filter-btn" onclick="filter('Microsoft')">Microsoft <span class="count-badge">6</span></button><button id="btn-Cisco" class="filter-btn" onclick="filter('Cisco')">Cisco <span class="count-badge">6</span></button><button id="btn-Citrix" class="filter-btn" onclick="filter('Citrix')">Citrix <span class="count-badge">3</span></button><button id="btn-Palo Alto" class="filter-btn" onclick="filter('Palo Alto')">Palo Alto <span class="count-badge">2</span></button><button id="btn-Check Point" class="filter-btn" onclick="filter('Check Point')">Check Point <span class="count-badge">1</span></button><button id="btn-Fortinet" class="filter-btn" onclick="filter('Fortinet')">Fortinet <span class="count-badge">3</span></button><button id="btn-Aruba" class="filter-btn" onclick="filter('Aruba')">Aruba <span class="count-badge">0</span></button><button id="btn-Other" class="filter-btn" onclick="filter('Other')">Other / Misc <span class="count-badge">79</span></button>
             <div class="section-label">LIFECYCLE TRACKER</div>
             
         <div class="eol-item st-expired">
@@ -158,6 +158,27 @@
             <div id="vulns" class="tab-content active">
                 <div class="grid">
                     
+        <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-10</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136858" target="_blank" class="cve-title">JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (CVE-2026-136858) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Fortinet" data-vendor="Fortinet">
+            <span class="tag">Fortinet</span><span class="tag" style="float:right">2026-12-10</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-147577" target="_blank" class="cve-title">Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (CVE-2026-147577) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Palo" data-vendor="Palo Alto">
+            <span class="tag">Palo Alto</span><span class="tag" style="float:right">2026-12-10</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-0342" target="_blank" class="cve-title">Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (CVE-2026-0342) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
         <div class="card vendor-Other" data-vendor="Other">
             <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
             <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871" target="_blank" class="cve-title">Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871) ↗</a>
@@ -837,27 +858,6 @@
             <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
             <div class="kql-box"><div class="kql-code">KQL: DeviceTvmSoftwareVulnerabilities | where CveId == 'CVE-2026-65660' | summarize count() by DeviceName</div><button class="copy-btn" onclick="copyKql('CVE-2026-65660')">Copy</button></div>
         </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-25</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-87902" target="_blank" class="cve-title">WordPress Core Remote File Inclusion Vulnerability (CVE-2026-87902) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">WordPress Core contains a remote file inclusion vulnerability which could allow an unauthenticated attacker to make page-template resolution include a chosen readable local `.php` file outside the active theme directories, leading to remote code execution.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-24</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-5430" target="_blank" class="cve-title">WSO2 Multiple Products Path Traversal Vulnerability (CVE-2026-5430) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">WSO2 API Control Plane, API Manager, Traffic Manager & Universal Gateway contain a path traversal vulnerability that could allow for unrestricted file upload and lead to remote code execution.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-24</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-71362" target="_blank" class="cve-title">Adobe Commerce and Magento Incorrect Authorization Vulnerability (CVE-2026-71362) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Adobe Commerce and Magento contains an incorrect authorization vulnerability that could allow an attacker to leverage this vulnerability to gain elevated access to sensitive resources without any user interaction.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
                 </div>
             </div>
             
@@ -865,7 +865,7 @@
                 <h3>Live Service Status (Public Feeds)</h3>
                 
         <div class="list-item status-warning">
-            <span class="meta" style="color:#f59e0b">Windows Issue • Wed, 09 Dec 2026</span>
+            <span class="meta" style="color:#f59e0b">Windows Issue • Thu, 10 Dec 2026</span>
             <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2025" target="_blank" class="item-link">Windows Server 2025 ↗</a>
             <div class="item-desc">SummaryOriginating updateStatusLast updated SQL Server linked server connections might remain openConnections to external databases such as Oracle and PostgreSQL can accumulate over timeOS Build 26100.33650 KB51266462026-10-13Resolved KB51346352026-12-08 10:16 PT Users might be unable to sign in to OWA or send emails on Exchange ServerIssue....</div>
         </div>
@@ -875,7 +875,7 @@
             <div class="item-desc">macOS Platform single sign-on known issues and troubleshooting Summarize this article for me In this article This article outlines the current known issues and common questions with macOS Platform single sign-on (PSSO). It provides issue solutions and information on how to report an issue that isn't covered. This article also includes....</div>
         </div>
         <div class="list-item status-warning">
-            <span class="meta" style="color:#f59e0b">Windows Issue • Wed, 09 Dec 2026</span>
+            <span class="meta" style="color:#f59e0b">Windows Issue • Thu, 10 Dec 2026</span>
             <a href="https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2022" target="_blank" class="item-link">Windows Server 2022 ↗</a>
             <div class="item-desc">Windows Server 2022 Summarize this article for me In this article known issues and notifications Find information on known issues and the servicing status for Windows Server 2022. For immediate help with Windows update issues, click here if you are using a Windows device to open the Get Help app or go to support.microsoft.com. Follow....</div>
         </div>
@@ -895,36 +895,36 @@
                 <h3>Curated Security News</h3>
                 
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" target="_blank" class="item-link">26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian ↗</a>
+            <span class="meta">The Hacker News • Fri, 11 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html" target="_blank" class="item-link">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html" target="_blank" class="item-link">Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html" target="_blank" class="item-link">Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html" target="_blank" class="item-link">The Top 5 Predictions for AI Penetration Testing in 2027 ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html" target="_blank" class="item-link">ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html" target="_blank" class="item-link">Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html" target="_blank" class="item-link">Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html" target="_blank" class="item-link">Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html" target="_blank" class="item-link">Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html" target="_blank" class="item-link">IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" target="_blank" class="item-link">Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html" target="_blank" class="item-link">Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html" target="_blank" class="item-link">Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html" target="_blank" class="item-link">Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them ↗</a>
+            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html" target="_blank" class="item-link">Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw ↗</a>
         </div>
         <div class="list-item">
             <span class="meta">Dark Reading • Wed, 09 Dec 2026</span>
