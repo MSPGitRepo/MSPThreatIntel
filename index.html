@@ -83,7 +83,7 @@
         <div class="sidebar">
             <h1>MSP Threat Intel</h1>
             <div class="section-label">VULNERABILITY FILTER</div>
-            <button id="btn-All" class="filter-btn active" onclick="filter('All')">All Vendors <span class="count-badge">100</span></button><button id="btn-Microsoft" class="filter-btn" onclick="filter('Microsoft')">Microsoft <span class="count-badge">5</span></button><button id="btn-Cisco" class="filter-btn" onclick="filter('Cisco')">Cisco <span class="count-badge">5</span></button><button id="btn-Citrix" class="filter-btn" onclick="filter('Citrix')">Citrix <span class="count-badge">3</span></button><button id="btn-Palo Alto" class="filter-btn" onclick="filter('Palo Alto')">Palo Alto <span class="count-badge">1</span></button><button id="btn-Check Point" class="filter-btn" onclick="filter('Check Point')">Check Point <span class="count-badge">3</span></button><button id="btn-Fortinet" class="filter-btn" onclick="filter('Fortinet')">Fortinet <span class="count-badge">2</span></button><button id="btn-Aruba" class="filter-btn" onclick="filter('Aruba')">Aruba <span class="count-badge">0</span></button><button id="btn-Other" class="filter-btn" onclick="filter('Other')">Other / Misc <span class="count-badge">81</span></button>
+            <button id="btn-All" class="filter-btn active" onclick="filter('All')">All Vendors <span class="count-badge">100</span></button><button id="btn-Microsoft" class="filter-btn" onclick="filter('Microsoft')">Microsoft <span class="count-badge">6</span></button><button id="btn-Cisco" class="filter-btn" onclick="filter('Cisco')">Cisco <span class="count-badge">6</span></button><button id="btn-Citrix" class="filter-btn" onclick="filter('Citrix')">Citrix <span class="count-badge">3</span></button><button id="btn-Palo Alto" class="filter-btn" onclick="filter('Palo Alto')">Palo Alto <span class="count-badge">1</span></button><button id="btn-Check Point" class="filter-btn" onclick="filter('Check Point')">Check Point <span class="count-badge">1</span></button><button id="btn-Fortinet" class="filter-btn" onclick="filter('Fortinet')">Fortinet <span class="count-badge">2</span></button><button id="btn-Aruba" class="filter-btn" onclick="filter('Aruba')">Aruba <span class="count-badge">0</span></button><button id="btn-Other" class="filter-btn" onclick="filter('Other')">Other / Misc <span class="count-badge">81</span></button>
             <div class="section-label">LIFECYCLE TRACKER</div>
             
         <div class="eol-item st-expired">
@@ -158,6 +158,48 @@
             <div id="vulns" class="tab-content active">
                 <div class="grid">
                     
+        <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871" target="_blank" class="cve-title">Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-52910" target="_blank" class="cve-title">Linux Kernel BPF Reuseport Race Condition Vulnerability (CVE-2026-52910) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Microsoft" data-vendor="Microsoft">
+            <span class="tag">Microsoft</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-142748" target="_blank" class="cve-title">Microsoft .NET Framework Code Injection Vulnerability (CVE-2026-142748) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            <div class="kql-box"><div class="kql-code">KQL: DeviceTvmSoftwareVulnerabilities | where CveId == 'CVE-2026-142748' | summarize count() by DeviceName</div><button class="copy-btn" onclick="copyKql('CVE-2026-142748')">Copy</button></div>
+        </div>
+        <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145717" target="_blank" class="cve-title">F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (CVE-2026-145717) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144435" target="_blank" class="cve-title">F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (CVE-2026-144435) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Cisco" data-vendor="Cisco">
+            <span class="tag">Cisco</span><span class="tag" style="float:right">2026-12-09</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-131530" target="_blank" class="cve-title">Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (CVE-2026-131530) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
         <div class="card vendor-Microsoft" data-vendor="Microsoft">
             <span class="tag">Microsoft</span><span class="tag" style="float:right">2026-12-07</span>
             <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145693" target="_blank" class="cve-title">Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (CVE-2026-145693) ↗</a>
@@ -816,48 +858,6 @@
             <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
             
         </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-22</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93952" target="_blank" class="cve-title">Arista VeloCloud Orchestrator Improper Input Validation Vulnerability (CVE-2026-93952) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Arista VeloCloud Orchestrator (VCO) on-prem contains an improper input validation vulnerability that may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-22</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-94127" target="_blank" class="cve-title">F5 BIG-IP APM Heap-based Buffer Overflow Vulnerability (CVE-2026-94127) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">F5 BIG-IP APM contains a heap-based buffer overflow vulnerability when access policy and an OAuth profile are configured on a virtual server. This vulnerability could allow an unauthenticated attacker to perform remote code execution.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Check" data-vendor="Check Point">
-            <span class="tag">Check Point</span><span class="tag" style="float:right">2026-09-22</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-93616" target="_blank" class="cve-title">Check Point Multiple Products Path Traversal Vulnerability (CVE-2026-93616) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Check Point Security Management Server, Multi-Domain Security Management Server, Log Server, Multi-Domain Log Server, and SmartEvent contain a path traversal vulnerability that allows an unauthenticated attacker to upload and execute arbitrary scripts.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Check" data-vendor="Check Point">
-            <span class="tag">Check Point</span><span class="tag" style="float:right">2026-09-22</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-85102" target="_blank" class="cve-title">Check Point Multiple Products Improper Certificate Validation Vulnerability (CVE-2026-85102) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Check Point Security Gateway and Check Point Spark Firewall using Site to Site VPN or Remote Access VPN contain an improper certificate validation vulnerability which could allow an unauthenticated remote attacker to execute arbitrary code on the Gateway.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-21</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-7273" target="_blank" class="cve-title">Zyxel GS1900 Series Switches Stack-Based Buffer Overflow Vulnerability (CVE-2026-7273) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Zyxel GS1900 series switches contain a stack-based buffer overflow vulnerability in the CGI program which could allow a LAN-based, unauthenticated attacker to exploit the flaw and potentially execute OS commands via a crafted HTTP request.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-09-18</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2025-39964" target="_blank" class="cve-title">Linux Kernel Race Condition Vulnerability (CVE-2025-39964) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Linux Kernel contains a race condition vulnerability which allows concurrent writes to the same AF_ALG socket causing data to be unpredictably interleaved and creating inconsistencies in the socket's internal state.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
                 </div>
             </div>
             
@@ -896,6 +896,26 @@
                 
         <div class="list-item">
             <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html" target="_blank" class="item-link">26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html" target="_blank" class="item-link">Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html" target="_blank" class="item-link">The Top 5 Predictions for AI Penetration Testing in 2027 ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html" target="_blank" class="item-link">Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html" target="_blank" class="item-link">Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
             <a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html" target="_blank" class="item-link">IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers ↗</a>
         </div>
         <div class="list-item">
@@ -907,28 +927,12 @@
             <a href="https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html" target="_blank" class="item-link">Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Wed, 09 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html" target="_blank" class="item-link">Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">The Hacker News • Tue, 08 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html" target="_blank" class="item-link">5 AI Attacks of 2026: What to Test on Your Website Now ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">The Hacker News • Tue, 08 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html" target="_blank" class="item-link">Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw ↗</a>
+            <span class="meta">Dark Reading • Wed, 09 Dec 2026</span>
+            <a href="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation" target="_blank" class="item-link">Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation ↗</a>
         </div>
         <div class="list-item">
             <span class="meta">Dark Reading • Tue, 08 Dec 2026</span>
             <a href="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes" target="_blank" class="item-link">Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">Dark Reading • Mon, 07 Dec 2026</span>
-            <a href="https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog" target="_blank" class="item-link">CISA Adds Critical Azure API Flaw to KEV Catalog ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">Dark Reading • Mon, 07 Dec 2026</span>
-            <a href="https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day" target="_blank" class="item-link">Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw ↗</a>
         </div>
             </div>
         </div>
