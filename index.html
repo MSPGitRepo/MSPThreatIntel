@@ -179,6 +179,13 @@
             <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
             
         </div>
+        <div class="card vendor-Microsoft" data-vendor="Microsoft">
+            <span class="tag">Microsoft</span><span class="tag" style="float:right">2026-12-10</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-105519" target="_blank" class="cve-title">Microsoft Windows Improper Resolution of Path Equivalence Vulnerability (CVE-2026-105519) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            <div class="kql-box"><div class="kql-code">KQL: DeviceTvmSoftwareVulnerabilities | where CveId == 'CVE-2026-105519' | summarize count() by DeviceName</div><button class="copy-btn" onclick="copyKql('CVE-2026-105519')">Copy</button></div>
+        </div>
         <div class="card vendor-Other" data-vendor="Other">
             <span class="tag">Other</span><span class="tag" style="float:right">2026-12-09</span>
             <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-23871" target="_blank" class="cve-title">Meta Platforms WhatsApp Improper Input Validation Vulnerability (CVE-2026-23871) ↗</a>
@@ -851,13 +858,6 @@
             <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
             
         </div>
-        <div class="card vendor-Microsoft" data-vendor="Microsoft">
-            <span class="tag">Microsoft</span><span class="tag" style="float:right">2026-09-25</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-65660" target="_blank" class="cve-title">Microsoft SharePoint Code Injection Vulnerability (CVE-2026-65660) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Microsoft SharePoint contains a code injection vulnerability which could allow an authorized attacker to execute code over a network.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            <div class="kql-box"><div class="kql-code">KQL: DeviceTvmSoftwareVulnerabilities | where CveId == 'CVE-2026-65660' | summarize count() by DeviceName</div><button class="copy-btn" onclick="copyKql('CVE-2026-65660')">Copy</button></div>
-        </div>
                 </div>
             </div>
             
@@ -896,6 +896,14 @@
                 
         <div class="list-item">
             <span class="meta">The Hacker News • Fri, 11 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html" target="_blank" class="item-link">Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Fri, 11 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" target="_blank" class="item-link">Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability ↗</a>
+        </div>
+        <div class="list-item">
+            <span class="meta">The Hacker News • Fri, 11 Dec 2026</span>
             <a href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html" target="_blank" class="item-link">Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation ↗</a>
         </div>
         <div class="list-item">
@@ -915,24 +923,12 @@
             <a href="https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html" target="_blank" class="item-link">Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html" target="_blank" class="item-link">Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html" target="_blank" class="item-link">Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">The Hacker News • Thu, 10 Dec 2026</span>
-            <a href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html" target="_blank" class="item-link">Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw ↗</a>
+            <span class="meta">Dark Reading • Thu, 10 Dec 2026</span>
+            <a href="https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games" target="_blank" class="item-link">Researchers Trick Offensive AI Agents Into Playing Video Games ↗</a>
         </div>
         <div class="list-item">
             <span class="meta">Dark Reading • Wed, 09 Dec 2026</span>
             <a href="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation" target="_blank" class="item-link">Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation ↗</a>
-        </div>
-        <div class="list-item">
-            <span class="meta">Dark Reading • Tue, 08 Dec 2026</span>
-            <a href="https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes" target="_blank" class="item-link">Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes ↗</a>
         </div>
             </div>
         </div>
