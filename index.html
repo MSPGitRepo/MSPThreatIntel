@@ -159,6 +159,13 @@
                 <div class="grid">
                     
         <div class="card vendor-Other" data-vendor="Other">
+            <span class="tag">Other</span><span class="tag" style="float:right">2026-12-31</span>
+            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-160777" target="_blank" class="cve-title">Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-160777) ↗</a>
+            <p style="font-size:0.9rem; color:#475569;">Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.</p>
+            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
+            
+        </div>
+        <div class="card vendor-Other" data-vendor="Other">
             <span class="tag">Other</span><span class="tag" style="float:right">2026-12-30</span>
             <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-107105" target="_blank" class="cve-title">Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability (CVE-2026-107105) ↗</a>
             <p style="font-size:0.9rem; color:#475569;">Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.</p>
@@ -851,13 +858,6 @@
             <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
             
         </div>
-        <div class="card vendor-Other" data-vendor="Other">
-            <span class="tag">Other</span><span class="tag" style="float:right">2026-11-18</span>
-            <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-90436" target="_blank" class="cve-title">Apache Axis Unsafe Reflection Vulnerability (CVE-2026-90436) ↗</a>
-            <p style="font-size:0.9rem; color:#475569;">Apache Axis contains an unsafe reflection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary code via a crafted SOAP fault message that causes Axis to load and instantiate an attacker-specified class when a suitable class is available on the application classpath. The impacted product(s) could be end-of-life (EoL) and/or end-of-service (EoS). Users are advised to discontinue use and/or transition to a supported version.</p>
-            <div style="font-size:0.8rem; background:#eff6ff; padding:8px; border-radius:4px; color:#1e40af;"><strong>ACTION:</strong> Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.</div>
-            
-        </div>
                 </div>
             </div>
             
@@ -884,11 +884,20 @@
             <a href="https://learn.microsoft.com/en-us/microsoftteams/devices/known-issues" target="_blank" class="item-link">Teams Device Known Issues - Microsoft Teams ↗</a>
             <div class="item-desc">Documentation index: https://learn.microsoft.com/llms.txt Teams Device Known Issues Summarize this article for me In this article Issues affecting multiple device types Issue Description Workaround Android 15 devices show unmonitored in Pro Management Portal Teams Android devices running Android 15 may offer limited management controls. Current....</div>
         </div>
+        <div class="list-item status-warning">
+            <span class="meta" style="color:#f59e0b">Windows Issue • Wed, 18 Nov 2026</span>
+            <a href="https://learn.microsoft.com/en-us/autopilot/known-issues" target="_blank" class="item-link">Windows Autopilot known issues ↗</a>
+            <div class="item-desc">This issue appears under Windows > Monitor > Windows Autopilot deployment status in the Microsoft Intune admin center. This issue occurs when the report treats an installation error from a nonblocking, best-effort Win32 app as an ESP-blocking failure. The event log contains an error similar to the following example: MDM PolicyManager: Merge....</div>
+        </div>
             </div>
 
             <div id="news" class="tab-content">
                 <h3>Curated Security News</h3>
                 
+        <div class="list-item">
+            <span class="meta">The Hacker News • Thu, 31 Dec 2026</span>
+            <a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html" target="_blank" class="item-link">ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks ↗</a>
+        </div>
         <div class="list-item">
             <span class="meta">The Hacker News • Thu, 31 Dec 2026</span>
             <a href="https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html" target="_blank" class="item-link">Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft ↗</a>
@@ -906,8 +915,8 @@
             <a href="https://thehackernews.com/2026/12/ubiquiti-patches-critical.html" target="_blank" class="item-link">Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls ↗</a>
         </div>
         <div class="list-item">
-            <span class="meta">Dark Reading • Wed, 23 Dec 2026</span>
-            <a href="https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control" target="_blank" class="item-link">F5 Bets Agent Intent Will Become a Critical Security Control ↗</a>
+            <span class="meta">Dark Reading • Thu, 31 Dec 2026</span>
+            <a href="https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026" target="_blank" class="item-link">The Good News: Cybersecurity's Bright Spots in 2026 ↗</a>
         </div>
             </div>
         </div>
